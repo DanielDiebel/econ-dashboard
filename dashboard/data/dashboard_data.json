@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated_at": "2026-12-11T08:22:57Z",
+    "updated_at": "2026-12-12T06:38:51Z",
     "series_count": 36
   },
   "series": {
@@ -5404,13 +5404,13 @@
       "category": "rates",
       "frequency": "daily",
       "unit": "%",
-      "latest_value": 3.89,
-      "latest_date": "2026-12-09",
+      "latest_value": 4.14,
+      "latest_date": "2026-12-10",
       "prev_value": 3.89,
-      "prev_date": "2026-12-08",
-      "change": 0.0,
-      "change_pct": 0.0,
-      "change_bps": 0.0,
+      "prev_date": "2026-12-09",
+      "change": 0.25,
+      "change_pct": 6.4267,
+      "change_bps": 25.0,
       "history": [
         {
           "date": "2023-01-01",
@@ -11167,6 +11167,10 @@
         {
           "date": "2026-12-09",
           "value": 3.89
+        },
+        {
+          "date": "2026-12-10",
+          "value": 4.14
         }
       ]
     },
@@ -11380,13 +11384,13 @@
       "category": "rates",
       "frequency": "daily",
       "unit": "%",
-      "latest_value": 4.92,
-      "latest_date": "2026-12-09",
-      "prev_value": 5.01,
-      "prev_date": "2026-12-08",
-      "change": -0.09,
-      "change_pct": -1.7964,
-      "change_bps": -9.0,
+      "latest_value": 4.93,
+      "latest_date": "2026-12-10",
+      "prev_value": 4.92,
+      "prev_date": "2026-12-09",
+      "change": 0.01,
+      "change_pct": 0.2033,
+      "change_bps": 1.0,
       "history": [
         {
           "date": "2023-01-03",
@@ -15323,6 +15327,10 @@
         {
           "date": "2026-12-09",
           "value": 4.92
+        },
+        {
+          "date": "2026-12-10",
+          "value": 4.93
         }
       ]
     },
@@ -15333,12 +15341,12 @@
       "frequency": "daily",
       "unit": "%",
       "latest_value": 4.78,
-      "latest_date": "2026-12-09",
-      "prev_value": 4.83,
-      "prev_date": "2026-12-08",
-      "change": -0.05,
-      "change_pct": -1.0352,
-      "change_bps": -5.0,
+      "latest_date": "2026-12-10",
+      "prev_value": 4.78,
+      "prev_date": "2026-12-09",
+      "change": 0.0,
+      "change_pct": 0.0,
+      "change_bps": 0.0,
       "history": [
         {
           "date": "2023-01-03",
@@ -19275,6 +19283,10 @@
         {
           "date": "2026-12-09",
           "value": 4.78
+        },
+        {
+          "date": "2026-12-10",
+          "value": 4.78
         }
       ]
     },
@@ -19285,12 +19297,12 @@
       "frequency": "daily",
       "unit": "%",
       "latest_value": 4.78,
-      "latest_date": "2026-12-09",
-      "prev_value": 4.85,
-      "prev_date": "2026-12-08",
-      "change": -0.07,
-      "change_pct": -1.4433,
-      "change_bps": -7.0,
+      "latest_date": "2026-12-10",
+      "prev_value": 4.78,
+      "prev_date": "2026-12-09",
+      "change": 0.0,
+      "change_pct": 0.0,
+      "change_bps": 0.0,
       "history": [
         {
           "date": "2023-01-03",
@@ -23227,6 +23239,10 @@
         {
           "date": "2026-12-09",
           "value": 4.78
+        },
+        {
+          "date": "2026-12-10",
+          "value": 4.78
         }
       ]
     },
@@ -23236,13 +23252,13 @@
       "category": "rates",
       "frequency": "daily",
       "unit": "%",
-      "latest_value": 5.31,
-      "latest_date": "2026-12-09",
-      "prev_value": 5.38,
-      "prev_date": "2026-12-08",
-      "change": -0.07,
-      "change_pct": -1.3011,
-      "change_bps": -7.0,
+      "latest_value": 5.3,
+      "latest_date": "2026-12-10",
+      "prev_value": 5.31,
+      "prev_date": "2026-12-09",
+      "change": -0.01,
+      "change_pct": -0.1883,
+      "change_bps": -1.0,
       "history": [
         {
           "date": "2023-01-03",
@@ -27179,6 +27195,10 @@
         {
           "date": "2026-12-09",
           "value": 5.31
+        },
+        {
+          "date": "2026-12-10",
+          "value": 5.3
         }
       ]
     },
@@ -27188,13 +27208,13 @@
       "category": "rates",
       "frequency": "daily",
       "unit": "%",
-      "latest_value": 4.26,
-      "latest_date": "2026-12-09",
+      "latest_value": 4.25,
+      "latest_date": "2026-12-10",
       "prev_value": 4.26,
-      "prev_date": "2026-12-08",
-      "change": 0.0,
-      "change_pct": 0.0,
-      "change_bps": 0.0,
+      "prev_date": "2026-12-09",
+      "change": -0.01,
+      "change_pct": -0.2347,
+      "change_bps": -1.0,
       "history": [
         {
           "date": "2023-01-03",
@@ -31131,6 +31151,10 @@
         {
           "date": "2026-12-09",
           "value": 4.26
+        },
+        {
+          "date": "2026-12-10",
+          "value": 4.25
         }
       ]
     },
@@ -31140,13 +31164,13 @@
       "category": "rates",
       "frequency": "daily",
       "unit": "%",
-      "latest_value": 0.15,
-      "latest_date": "2026-12-10",
-      "prev_value": 0.14,
-      "prev_date": "2026-12-09",
-      "change": 0.01,
-      "change_pct": 7.1429,
-      "change_bps": 1.0,
+      "latest_value": 0.14,
+      "latest_date": "2026-12-11",
+      "prev_value": 0.15,
+      "prev_date": "2026-12-10",
+      "change": -0.01,
+      "change_pct": -6.6667,
+      "change_bps": -1.0,
       "history": [
         {
           "date": "2023-01-03",
@@ -35087,6 +35111,10 @@
         {
           "date": "2026-12-10",
           "value": 0.15
+        },
+        {
+          "date": "2026-12-11",
+          "value": 0.14
         }
       ]
     },
@@ -35096,13 +35124,13 @@
       "category": "rates",
       "frequency": "daily",
       "unit": "%",
-      "latest_value": 0.57,
-      "latest_date": "2026-12-10",
-      "prev_value": 0.54,
-      "prev_date": "2026-12-09",
-      "change": 0.03,
-      "change_pct": 5.5556,
-      "change_bps": 3.0,
+      "latest_value": 0.51,
+      "latest_date": "2026-12-11",
+      "prev_value": 0.57,
+      "prev_date": "2026-12-10",
+      "change": -0.06,
+      "change_pct": -10.5263,
+      "change_bps": -6.0,
       "history": [
         {
           "date": "2023-01-03",
@@ -39043,6 +39071,10 @@
         {
           "date": "2026-12-10",
           "value": 0.57
+        },
+        {
+          "date": "2026-12-11",
+          "value": 0.51
         }
       ]
     },
@@ -39052,13 +39084,13 @@
       "category": "rates",
       "frequency": "daily",
       "unit": "%",
-      "latest_value": 3.91,
-      "latest_date": "2026-12-09",
+      "latest_value": 4.15,
+      "latest_date": "2026-12-10",
       "prev_value": 3.91,
-      "prev_date": "2026-12-08",
-      "change": 0.0,
-      "change_pct": 0.0,
-      "change_bps": 0.0,
+      "prev_date": "2026-12-09",
+      "change": 0.24,
+      "change_pct": 6.1381,
+      "change_bps": 24.0,
       "history": [
         {
           "date": "2023-01-03",
@@ -42987,6 +43019,10 @@
         {
           "date": "2026-12-09",
           "value": 3.91
+        },
+        {
+          "date": "2026-12-10",
+          "value": 4.15
         }
       ]
     },
